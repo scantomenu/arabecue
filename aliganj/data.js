@@ -28,7 +28,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Masala [1 Piece]+2 Rumali Roti+Biryani Rice [Half]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-masala-combo.jpg"
+                    "image": "food-images/chicken-masala-combo.jpg"
                 },
                 {
                     "name": "Butter Chicken Combo",
@@ -40,7 +40,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Butter Chicken [Quarter]+ 2 Rumali Roti",
                     "tag": "",
-                    "image": "swiggy-data/images/butter-chicken-combo.jpg"
+                    "image": "food-images/butter-chicken-combo.jpg"
                 },
                 {
                     "name": "Chicken Korma Combo",
@@ -52,7 +52,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Korma [1 Piece]+1 Rumali Roti+Biryani Rice [Quarter]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-korma-combo.jpg"
+                    "image": "food-images/chicken-korma-combo.jpg"
                 },
                 {
                     "name": "Butter Chicken Rice Meal[Butter Chicken + Biryani Rice]",
@@ -64,7 +64,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Butter Chicken [1 Piece]+Biryani Rice+1 Rumali Roti",
                     "tag": "",
-                    "image": "swiggy-data/images/butter-chicken-rice-meal-butter-chicken-biryani-rice.jpg"
+                    "image": "food-images/butter-chicken-rice-meal-butter-chicken-biryani-rice.jpg"
                 },
                 {
                     "name": "Chicken All In One Combo",
@@ -76,7 +76,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Lollipop [2 Pieces]+Chicken Boneless Strips [2 Pieces]+Chicken Nuggets [2 Pieces]+Pepsi Soft Beverage/Thums Up Soft Beverage [200 ml] [Subject to Availability]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-all-in-one-combo.jpg"
+                    "image": "food-images/chicken-all-in-one-combo.jpg"
                 },
                 {
                     "name": "Chicken Popcorn With Spicy Rice [Half] Combo",
@@ -88,7 +88,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Popcorn+Spicy Rice [Half]+Pepsi/Thums Up [300 ml] [Subject to Availability]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-popcorn-with-spicy-rice-half-combo.jpg"
+                    "image": "food-images/chicken-popcorn-with-spicy-rice-half-combo.jpg"
                 },
                 {
                     "name": "Chicken Shawarma With Cold Beverage [200 Ml]",
@@ -100,7 +100,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Shawarma+Campa/Thums Up [300 ml] [Subject to Availability]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-shawarma-with-cold-beverage-200-ml.jpg"
+                    "image": "food-images/chicken-shawarma-with-cold-beverage-200-ml.jpg"
                 },
                 {
                     "name": "Match Day Special Meal [Serves 2]",
@@ -112,7 +112,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Shawarma+Hyderabadi Chicken Biryani [Quarter]+Chicken Wings [2 Pieces]+Thums Up [250 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/match-day-special-meal-serves-2.jpg"
+                    "image": "food-images/match-day-special-meal-serves-2.jpg"
                 },
                 {
                     "name": "Match Combo [Serves 2]",
@@ -124,7 +124,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Masala [Quarter]+ 2 Rumali Roti + Chicken Biryani [Quarter]",
                     "tag": "",
-                    "image": "swiggy-data/images/match-combo-serves-2.jpg"
+                    "image": "food-images/match-combo-serves-2.jpg"
                 },
                 {
                     "name": "Jumbo Rice Meal",
@@ -136,7 +136,7 @@ const MENU_DATA = {
                     ],
                     "desc": "",
                     "tag": "",
-                    "image": "swiggy-data/images/jumbo-rice-meal.jpg"
+                    "image": "food-images/jumbo-rice-meal.jpg"
                 },
                 {
                     "name": "Arabecue Special Mini Rice Meal",
@@ -148,7 +148,7 @@ const MENU_DATA = {
                     ],
                     "desc": "",
                     "tag": "",
-                    "image": "swiggy-data/images/arabecue-special-mini-rice-meal.jpg"
+                    "image": "food-images/arabecue-special-mini-rice-meal.jpg"
                 }
             ]
         },
@@ -165,7 +165,7 @@ const MENU_DATA = {
                     ],
                     "desc": "",
                     "tag": "",
-                    "image": "swiggy-data/images/crispy-peri-peri-fries.jpg"
+                    "image": "food-images/crispy-peri-peri-fries.jpg"
                 }
             ]
         },
@@ -182,7 +182,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Authentic Hyderabadi biryani with blissful aroma.",
                     "tag": "Bestseller",
-                    "image": "swiggy-data/images/hyderabadi-chicken-biryani.jpg"
+                    "image": "food-images/hyderabadi-chicken-biryani.jpg"
                 },
                 {
                     "name": "Chicken Lollipop [8 Pieces]",
@@ -194,7 +194,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Crispy from outside, tender from inside.",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-lollipop-8-pieces.jpg"
+                    "image": "food-images/chicken-lollipop-8-pieces.jpg"
                 },
                 {
                     "name": "Chicken Roast Rice [Quarter]",
@@ -206,7 +206,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Barbeque Chicken [1 Piece]+Roast Rice [Quarter]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-roast-rice-quarter.jpg"
+                    "image": "food-images/chicken-roast-rice-quarter.jpg"
                 },
                 {
                     "name": "Fish Al Faham [Quarter]",
@@ -218,7 +218,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Barbecue fish [half] in roast rice.",
                     "tag": "",
-                    "image": "swiggy-data/images/fish-al-faham-quarter.jpg"
+                    "image": "food-images/fish-al-faham-quarter.jpg"
                 },
                 {
                     "name": "Special Hyderabadi Mutton Biryani",
@@ -230,7 +230,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Long-grain basmati rice layered with tender mutton and slow-cooked in authentic Hyderabadi style with aromatic whole spices. Served with raita.",
                     "tag": "",
-                    "image": "swiggy-data/images/special-hyderabadi-mutton-biryani.jpg"
+                    "image": "food-images/special-hyderabadi-mutton-biryani.jpg"
                 },
                 {
                     "name": "Biryani Rice",
@@ -242,7 +242,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Flavored aromatic rice.",
                     "tag": "",
-                    "image": "swiggy-data/images/biryani-rice.jpg"
+                    "image": "food-images/biryani-rice.jpg"
                 },
                 {
                     "name": "Biryani Rice.",
@@ -254,7 +254,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Flavored aromatic rice.",
                     "tag": "",
-                    "image": "swiggy-data/images/biryani-rice-2.jpg"
+                    "image": "food-images/biryani-rice-2.jpg"
                 },
                 {
                     "name": "Chicken Al Faham Mandi",
@@ -266,7 +266,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Rich flavour aromatic rice layered with marinated chicken pieces in a delicate blend of whole spices served along with raita.",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-al-faham-mandi.jpg"
+                    "image": "food-images/chicken-al-faham-mandi.jpg"
                 },
                 {
                     "name": "Chicken Barbeque Mandi",
@@ -278,7 +278,7 @@ const MENU_DATA = {
                     ],
                     "desc": "",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-barbeque-mandi.jpg"
+                    "image": "food-images/chicken-barbeque-mandi.jpg"
                 },
                 {
                     "name": "Full tandoori rosted",
@@ -302,7 +302,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Whole tandori crispy fish",
                     "tag": "",
-                    "image": "swiggy-data/images/whole-fish.jpg"
+                    "image": "food-images/whole-fish.jpg"
                 },
                 {
                     "name": "Bucket Biryani",
@@ -314,7 +314,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Dive into a bucket of flavour, overflowing with frangant rice, succulent pieces of",
                     "tag": "",
-                    "image": "swiggy-data/images/bucket-biryani.jpg"
+                    "image": "food-images/bucket-biryani.jpg"
                 }
             ]
         },
@@ -331,7 +331,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Finger licking boneless chicken, coated and fried to crispy perfections.",
                     "tag": "Bestseller",
-                    "image": "swiggy-data/images/boneless-chicken-popcorn-1-pack.jpg"
+                    "image": "food-images/boneless-chicken-popcorn-1-pack.jpg"
                 },
                 {
                     "name": "Chicken Wings",
@@ -343,7 +343,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Extra spicy and crunchy chicken.",
                     "tag": "Bestseller",
-                    "image": "swiggy-data/images/chicken-wings.jpg"
+                    "image": "food-images/chicken-wings.jpg"
                 },
                 {
                     "name": "Chicken Lollipop",
@@ -355,7 +355,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Extra spicy and crunchy chicken.",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-lollipop.jpg"
+                    "image": "food-images/chicken-lollipop.jpg"
                 },
                 {
                     "name": "Boneless Chicken Strips",
@@ -367,7 +367,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Finger licking boneless chicken.",
                     "tag": "",
-                    "image": "swiggy-data/images/boneless-chicken-strips.jpg"
+                    "image": "food-images/boneless-chicken-strips.jpg"
                 },
                 {
                     "name": "Fried And Crispy Chicken [1 Piece]",
@@ -379,7 +379,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Extra spicy and crunchy chicken.",
                     "tag": "",
-                    "image": "swiggy-data/images/fried-and-crispy-chicken-1-piece.jpg"
+                    "image": "food-images/fried-and-crispy-chicken-1-piece.jpg"
                 },
                 {
                     "name": "Chicken Wings Bucket[10 Pc]",
@@ -391,7 +391,7 @@ const MENU_DATA = {
                     ],
                     "desc": "10Pc crispy hot wings bucket with mayo and sauce",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-wings-bucket-10-pc.jpg"
+                    "image": "food-images/chicken-wings-bucket-10-pc.jpg"
                 },
                 {
                     "name": "Chicken Al Faham Mandi",
@@ -403,7 +403,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Rich flavour aromatic rice layered with marinated chicken pieces in a delicate blend of whole spices served along with raita.",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-al-faham-mandi-2.jpg"
+                    "image": "food-images/chicken-al-faham-mandi-2.jpg"
                 },
                 {
                     "name": "Boneless Chicken Nuggets",
@@ -415,7 +415,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Finger licking boneless chicken.",
                     "tag": "",
-                    "image": "swiggy-data/images/boneless-chicken-nuggets.jpg"
+                    "image": "food-images/boneless-chicken-nuggets.jpg"
                 },
                 {
                     "name": "Barbecue Chicken Legs",
@@ -427,7 +427,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Juicy barbecue chicken legs with a smoky roast and crisp finish, served for a bold and satisfying bite.",
                     "tag": "",
-                    "image": "swiggy-data/images/barbecue-chicken-legs.jpg"
+                    "image": "food-images/barbecue-chicken-legs.jpg"
                 },
                 {
                     "name": "Hot & Crispy Chicken (1pc)",
@@ -439,7 +439,7 @@ const MENU_DATA = {
                     ],
                     "desc": "10Pc crispy hot wings bucket with mayo and sauce",
                     "tag": "",
-                    "image": "swiggy-data/images/hot-crispy-chicken-1pc.jpg"
+                    "image": "food-images/hot-crispy-chicken-1pc.jpg"
                 },
                 {
                     "name": "Fish Popcorn",
@@ -451,7 +451,7 @@ const MENU_DATA = {
                     ],
                     "desc": "",
                     "tag": "",
-                    "image": "swiggy-data/images/fish-popcorn.jpg"
+                    "image": "food-images/fish-popcorn.jpg"
                 },
                 {
                     "name": "Tandoori fish",
@@ -463,7 +463,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Fish marinated in tandoori spices and cooked for a smoky, spicy flavour with a juicy centre.",
                     "tag": "",
-                    "image": "swiggy-data/images/tandoori-fish.jpg"
+                    "image": "food-images/tandoori-fish.jpg"
                 },
                 {
                     "name": "Grilled fish",
@@ -487,7 +487,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Tango Chicken [3 Pieces]+Bread Bun",
                     "tag": "",
-                    "image": "swiggy-data/images/tango-chicken-3-pieces.jpg"
+                    "image": "food-images/tango-chicken-3-pieces.jpg"
                 }
             ]
         },
@@ -504,7 +504,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken longer filled with chicken strip, lettuce and sauces.",
                     "tag": "Bestseller",
-                    "image": "swiggy-data/images/arabian-chicken-longer-burger.jpg"
+                    "image": "food-images/arabian-chicken-longer-burger.jpg"
                 },
                 {
                     "name": "Chicken Burger",
@@ -516,7 +516,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken burger",
                     "tag": "Bestseller",
-                    "image": "swiggy-data/images/chicken-burger.jpg"
+                    "image": "food-images/chicken-burger.jpg"
                 },
                 {
                     "name": "Chicken Grilled Burger",
@@ -528,7 +528,7 @@ const MENU_DATA = {
                     ],
                     "desc": "A grilled chicken patty layered in a soft bun with fresh toppings and sauces for a smoky, satisfying bite.",
                     "tag": "Bestseller",
-                    "image": "swiggy-data/images/chicken-grilled-burger.jpg"
+                    "image": "food-images/chicken-grilled-burger.jpg"
                 },
                 {
                     "name": "Chicken Cheese Burger",
@@ -540,7 +540,7 @@ const MENU_DATA = {
                     ],
                     "desc": "[Halal]",
                     "tag": "Bestseller",
-                    "image": "swiggy-data/images/chicken-cheese-burger.jpg"
+                    "image": "food-images/chicken-cheese-burger.jpg"
                 },
                 {
                     "name": "Special Zinger Burger",
@@ -552,7 +552,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Indulge in the ultimate crunch with our chicken zinger burger, a perfect blend of crispy, golden fried chicken fillet, soft, toasted bun, layered with fresh lettuce, creamy mayo and a hint of special seasoning coated in our signature spiced batter.",
                     "tag": "",
-                    "image": "swiggy-data/images/special-zinger-burger.jpg"
+                    "image": "food-images/special-zinger-burger.jpg"
                 },
                 {
                     "name": "Chicken Hotshot Burger",
@@ -564,7 +564,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Hot, spicy burger with a crispy chicken fillet, spicy sauces, fresh lettuce, rich toppings, all inside a soft and toasted bun.",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-hotshot-burger.jpg"
+                    "image": "food-images/chicken-hotshot-burger.jpg"
                 },
                 {
                     "name": "Korean Chicken Burger",
@@ -576,7 +576,7 @@ const MENU_DATA = {
                     ],
                     "desc": "A crispy chicken burger layered with Korean-style flavours in a soft bun for a spicy and savoury bite.",
                     "tag": "",
-                    "image": "swiggy-data/images/korean-chicken-burger.jpg"
+                    "image": "food-images/korean-chicken-burger.jpg"
                 },
                 {
                     "name": "Korean Longer Chicken Burger",
@@ -612,7 +612,7 @@ const MENU_DATA = {
                     ],
                     "desc": "",
                     "tag": "",
-                    "image": "swiggy-data/images/veg-cheese-burger.jpg"
+                    "image": "food-images/veg-cheese-burger.jpg"
                 },
                 {
                     "name": "Veg Burger",
@@ -624,7 +624,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Our best-selling burger with crispy patty, fresh onion and our signature sauce",
                     "tag": "",
-                    "image": "swiggy-data/images/veg-burger.jpg"
+                    "image": "food-images/veg-burger.jpg"
                 },
                 {
                     "name": "Veggie Burger",
@@ -636,7 +636,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Veggie Burger with Peas and Veggie Patty",
                     "tag": "",
-                    "image": "swiggy-data/images/veggie-burger.jpg"
+                    "image": "food-images/veggie-burger.jpg"
                 },
                 {
                     "name": "Aloo Tikki Burger",
@@ -648,7 +648,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Tasty Burger with Crispy aloo patty.",
                     "tag": "",
-                    "image": "swiggy-data/images/aloo-tikki-burger.jpg"
+                    "image": "food-images/aloo-tikki-burger.jpg"
                 }
             ]
         },
@@ -665,7 +665,7 @@ const MENU_DATA = {
                     ],
                     "desc": "4 Chicken Burger + 4 fried crispy chicken + 8 chicken wings + 8 Lolipop + full popcorn + Cold drink [500 ml].",
                     "tag": "",
-                    "image": "swiggy-data/images/big-house-party.jpg"
+                    "image": "food-images/big-house-party.jpg"
                 },
                 {
                     "name": "Arabecue Economy Meal",
@@ -677,7 +677,7 @@ const MENU_DATA = {
                     ],
                     "desc": "2 Fried and Crispy Chicken+1 Chicken Burger+2 Boneless Chicken Strip+Coke [200 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/arabecue-economy-meal-2.jpg"
+                    "image": "food-images/arabecue-economy-meal-2.jpg"
                 },
                 {
                     "name": "Arabecue Jumbo Meal",
@@ -689,7 +689,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Fried and Crispy Chicken [8 Pieces]+Chicken Burger+ Coke [500 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/arabecue-jumbo-meal-2.jpg"
+                    "image": "food-images/arabecue-jumbo-meal-2.jpg"
                 },
                 {
                     "name": "Small House Party",
@@ -701,7 +701,7 @@ const MENU_DATA = {
                     ],
                     "desc": "2 Chicken Burger + 2 fried crispy chicken + 3 chicken wings + 3 Lolipop + full popcorn.",
                     "tag": "",
-                    "image": "swiggy-data/images/small-house-party.jpg"
+                    "image": "food-images/small-house-party.jpg"
                 },
                 {
                     "name": "Arabecue Jumbo Rice Meal",
@@ -713,7 +713,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Spicy Rice Bowl [Full]+Fried and Crispy Chicken [2 Pieces]+Coke [500 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/arabecue-jumbo-meal.jpg"
+                    "image": "food-images/arabecue-jumbo-meal.jpg"
                 },
                 {
                     "name": "Friends Combo",
@@ -725,7 +725,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Biryani [half] + 3 Pc Lolipop + 200 ml cold drink.",
                     "tag": "",
-                    "image": "swiggy-data/images/friends-combo.jpg"
+                    "image": "food-images/friends-combo.jpg"
                 },
                 {
                     "name": "Arabecue Mini Rice Meal",
@@ -737,7 +737,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Spicy Rice Bowl [Half]+Fried and Crispy Chicken [1 Piece]+Coke [200 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/arabecue-mini-rice-meal.jpg"
+                    "image": "food-images/arabecue-mini-rice-meal.jpg"
                 }
             ]
         },
@@ -754,7 +754,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Slow-cooked mutton in a rich, nutty, and mildly spiced yogurt-based Mughlai gravy.",
                     "tag": "",
-                    "image": "swiggy-data/images/mutton-korma.jpg"
+                    "image": "food-images/mutton-korma.jpg"
                 },
                 {
                     "name": "Chicken Masala",
@@ -766,7 +766,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Spicy, flavorful chicken cooked in a rich, thick onion-tomato masala gravy.",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-masala.jpg"
+                    "image": "food-images/chicken-masala.jpg"
                 },
                 {
                     "name": "Butter Chicken",
@@ -778,7 +778,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Juicy chicken pieces simmered in a creamy tomato-butter gravy with mild spices.",
                     "tag": "",
-                    "image": "swiggy-data/images/butter-chicken.jpg"
+                    "image": "food-images/butter-chicken.jpg"
                 },
                 {
                     "name": "Mutton Do Pyaza",
@@ -790,7 +790,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Tender mutton pieces cooked with lots of onions and bold Indian spices for deep flavor.",
                     "tag": "",
-                    "image": "swiggy-data/images/mutton-do-pyaza.jpg"
+                    "image": "food-images/mutton-do-pyaza.jpg"
                 },
                 {
                     "name": "Chicken Kali Mirch",
@@ -802,7 +802,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Tender chicken cooked in a creamy, peppery black pepper gravy with mild spices.",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-kali-mirch.jpg"
+                    "image": "food-images/chicken-kali-mirch.jpg"
                 },
                 {
                     "name": "Chicken Do Pyaaza [2 Pieces]",
@@ -814,7 +814,7 @@ const MENU_DATA = {
                     ],
                     "desc": "",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-do-pyaaza-2-pieces.jpg"
+                    "image": "food-images/chicken-do-pyaaza-2-pieces.jpg"
                 }
             ]
         },
@@ -831,7 +831,7 @@ const MENU_DATA = {
                     ],
                     "desc": "",
                     "tag": "",
-                    "image": "swiggy-data/images/tandoori-roti-1-piece.jpg"
+                    "image": "food-images/tandoori-roti-1-piece.jpg"
                 },
                 {
                     "name": "Rumali Roti",
@@ -843,7 +843,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Soft and thin hand-tossed rumali roti, perfect for pairing with rich curries and kebab-style dishes.",
                     "tag": "",
-                    "image": "swiggy-data/images/rumali-roti.jpg"
+                    "image": "food-images/rumali-roti.jpg"
                 }
             ]
         },
@@ -860,7 +860,7 @@ const MENU_DATA = {
                     ],
                     "desc": "[Halal] A culinary masterpiece with finely chopped chicken infused with herbs and flavors and wrapper inside a soft roti.",
                     "tag": "Bestseller",
-                    "image": "swiggy-data/images/chicken-shawarma.jpg"
+                    "image": "food-images/chicken-shawarma.jpg"
                 },
                 {
                     "name": "Grilled Chicken Shawarma",
@@ -872,7 +872,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Grilled shawrma",
                     "tag": "",
-                    "image": "swiggy-data/images/grilled-chicken-shawarma.jpg"
+                    "image": "food-images/grilled-chicken-shawarma.jpg"
                 },
                 {
                     "name": "Arabian Shawarma",
@@ -884,7 +884,7 @@ const MENU_DATA = {
                     ],
                     "desc": "",
                     "tag": "",
-                    "image": "swiggy-data/images/arabian-shawarma.jpg"
+                    "image": "food-images/arabian-shawarma.jpg"
                 }
             ]
         },
@@ -901,7 +901,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Arabecue's Chicken Twister",
                     "tag": "Bestseller",
-                    "image": "swiggy-data/images/chicken-twister.jpg"
+                    "image": "food-images/chicken-twister.jpg"
                 },
                 {
                     "name": "Cheese Twisters",
@@ -954,7 +954,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Masala [1 Piece]+2 Rumali Roti+Biryani Rice [Half]",
                     "tag": "Bestseller",
-                    "image": "swiggy-data/images/chicken-masala-combo.jpg"
+                    "image": "food-images/chicken-masala-combo.jpg"
                 },
                 {
                     "name": "Arabecue Jumbo Meal",
@@ -966,7 +966,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Fried and Crispy Chicken [8 Pieces]+Chicken Burger+ Coke [500 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/arabecue-jumbo-meal.jpg"
+                    "image": "food-images/arabecue-jumbo-meal.jpg"
                 },
                 {
                     "name": "Arabecue Mini Rice Meal",
@@ -978,7 +978,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Spicy Rice Bowl [Half]+Fried and Crispy Chicken [1 Piece]+Coke [200 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/arabecue-mini-rice-meal.jpg"
+                    "image": "food-images/arabecue-mini-rice-meal.jpg"
                 },
                 {
                     "name": "Butter Chicken Combo",
@@ -990,7 +990,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Butter Chicken [Quarter]+ 2 Rumali Roti",
                     "tag": "",
-                    "image": "swiggy-data/images/butter-chicken-combo.jpg"
+                    "image": "food-images/butter-chicken-combo.jpg"
                 },
                 {
                     "name": "Arabecue Economy Meal",
@@ -1002,7 +1002,7 @@ const MENU_DATA = {
                     ],
                     "desc": "2 Fried and Crispy Chicken+1 Chicken Burger+2 Boneless Chicken Strip+Coke [200 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/arabecue-economy-meal.jpg"
+                    "image": "food-images/arabecue-economy-meal.jpg"
                 },
                 {
                     "name": "Chicken All In One Combo",
@@ -1014,7 +1014,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Lollipop [2 Pieces]+Chicken Boneless Strips [2 Pieces]+Chicken Nuggets [2 Pieces]+Pepsi Soft Beverage/Thums Up Soft Beverage [200 ml] [Subject to Availability]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-all-in-one-combo.jpg"
+                    "image": "food-images/chicken-all-in-one-combo.jpg"
                 },
                 {
                     "name": "Chicken Popcorn With Spicy Rice [Half] Combo",
@@ -1026,7 +1026,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Popcorn+Spicy Rice [Half]+Pepsi/Thums Up [300 ml] [Subject to Availability]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-popcorn-with-spicy-rice-half-combo-2.jpg"
+                    "image": "food-images/chicken-popcorn-with-spicy-rice-half-combo-2.jpg"
                 },
                 {
                     "name": "Arabecue Jumbo Rice Meal",
@@ -1038,7 +1038,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Spicy Rice Bowl [Full]+Fried and Crispy Chicken [2 Pieces]+Coke [500 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/arabecue-jumbo-rice-meal.jpg"
+                    "image": "food-images/arabecue-jumbo-rice-meal.jpg"
                 },
                 {
                     "name": "Match Day Special Meal [Serves 2]",
@@ -1050,7 +1050,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Shawarma+Hyderabadi Chicken Biryani [Quarter]+Chicken Wings [2 Pieces]+Thums Up [250 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/match-day-special-meal-serves-2-2.jpg"
+                    "image": "food-images/match-day-special-meal-serves-2-2.jpg"
                 },
                 {
                     "name": "Match Combo [Serves 2]",
@@ -1062,7 +1062,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Masala [Quarter]+ 2 Rumali Roti+Chicken Biryani [Quarter]",
                     "tag": "",
-                    "image": "swiggy-data/images/match-combo-serves-2-2.jpg"
+                    "image": "food-images/match-combo-serves-2-2.jpg"
                 },
                 {
                     "name": "Chicken Korma Combo",
@@ -1074,7 +1074,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Korma [1 Piece]+1 Rumali Roti+Biryani Rice [Quarter]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-korma-combo.jpg"
+                    "image": "food-images/chicken-korma-combo.jpg"
                 },
                 {
                     "name": "Butter Chicken Rice Meal[Butter Chicken + Biryani Rice]",
@@ -1086,7 +1086,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Butter Chicken [1 Piece]+Biryani Rice+1 Rumali Roti",
                     "tag": "",
-                    "image": "swiggy-data/images/butter-chicken-rice-meal-butter-chicken-biryani-rice-2.jpg"
+                    "image": "food-images/butter-chicken-rice-meal-butter-chicken-biryani-rice-2.jpg"
                 },
                 {
                     "name": "Chicken Shawarma With Cold Beverage [200 Ml]",
@@ -1098,7 +1098,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Shawarma+Campa/Thums Up [300 ml] [Subject to Availability]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-shawarma-with-cold-beverage-200-ml.jpg"
+                    "image": "food-images/chicken-shawarma-with-cold-beverage-200-ml.jpg"
                 },
                 {
                     "name": "Family Feast Combo",
@@ -1110,7 +1110,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken masala[Half]+5 Rumali Roti+Hyderabadi Chicken Biryani[2 Pieces] + Cold drink [500ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/family-feast-combo.jpg"
+                    "image": "food-images/family-feast-combo.jpg"
                 },
                 {
                     "name": "Chicken Masala [5 Pieces] With 5 Rumali Roti And Biryani Rice [Full]",
@@ -1122,7 +1122,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Masala [5 Pieces]+5 Rumali Roti+Biryani Rice [Full]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-masala-5-pieces-with-5-rumali-roti-and-biryani-rice-full.jpg"
+                    "image": "food-images/chicken-masala-5-pieces-with-5-rumali-roti-and-biryani-rice-full.jpg"
                 }
             ]
         },
@@ -1139,7 +1139,7 @@ const MENU_DATA = {
                     ],
                     "desc": "[Online]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-sizzler.jpg"
+                    "image": "food-images/chicken-sizzler.jpg"
                 }
             ]
         },
@@ -1156,7 +1156,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Butter Chicken [Quarter]+ Biryani Rice [Quarter]+2 Rumali Roti+Onion+Raita+Salad [Subject to Availability]",
                     "tag": "",
-                    "image": "swiggy-data/images/butter-chicken-saver-combo.jpg"
+                    "image": "food-images/butter-chicken-saver-combo.jpg"
                 },
                 {
                     "name": "Super Burger Combo",
@@ -1168,7 +1168,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Burger [1 Piece]+Lollipop [2 Pieces]+1 Campa Coke Soft Beverage [200 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/super-burger-combo.jpg"
+                    "image": "food-images/super-burger-combo.jpg"
                 },
                 {
                     "name": "Chicken Tender Combo",
@@ -1180,7 +1180,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Tender [2 Pieces]+Garlic Dip+Mayo Dip+Bread Bun",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-tender-combo.jpg"
+                    "image": "food-images/chicken-tender-combo.jpg"
                 },
                 {
                     "name": "Mutton Biryani With Lollipop",
@@ -1192,7 +1192,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Mutton Biryani [Quarter]+Lollipop [2 Pieces]+Campa Coke Soft Beverage [200 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/mutton-biryani-with-lollipop.jpg"
+                    "image": "food-images/mutton-biryani-with-lollipop.jpg"
                 },
                 {
                     "name": "Chicken Biryani Combo",
@@ -1204,7 +1204,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Biryani [Quarter]+Lollipop [2 Pieces]+Campa Coke Soft Beverage [200 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-biryani-combo.jpg"
+                    "image": "food-images/chicken-biryani-combo.jpg"
                 },
                 {
                     "name": "Match Day Biryani Combo",
@@ -1216,7 +1216,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Biryani [Half]+Lollipop [4 Pieces]+Campa Soft Beverage [200 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/match-day-biryani-combo.jpg"
+                    "image": "food-images/match-day-biryani-combo.jpg"
                 },
                 {
                     "name": "Match Day Burger Combo",
@@ -1228,7 +1228,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Burger [2 Pieces]+Lollipop [6 Pieces]+Strips [3 Piece]+2 Campa Soft Beverage [200 ml]",
                     "tag": "",
-                    "image": "swiggy-data/images/match-day-burger-combo.jpg"
+                    "image": "food-images/match-day-burger-combo.jpg"
                 },
                 {
                     "name": "Chicken Masala Saver Combo",
@@ -1240,7 +1240,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Masala [Quarter]+Biryani Rice [Quarter]+2 Rumali Roti +Onion+Raita+Salad [Subject to Availability]",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-masala-saver-combo.jpg"
+                    "image": "food-images/chicken-masala-saver-combo.jpg"
                 },
                 {
                     "name": "Mutton Biryani Combo",
@@ -1252,7 +1252,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Mutton Biryani [Quarter]+Chicken Lollipop [4 Pieces]+Campa Soft Beverage [200 ml]+Raita+Salad [Subject to Availability]",
                     "tag": "",
-                    "image": "swiggy-data/images/mutton-biryani-combo.jpg"
+                    "image": "food-images/mutton-biryani-combo.jpg"
                 },
                 {
                     "name": "Mutton Do Pyaza Combo",
@@ -1264,7 +1264,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Mutton DoPyaaza[Quarter]+Biryani Rice [Quarter]+2 Rumali Roti+Onion+Raita+Salad [Subject to Availability]",
                     "tag": "",
-                    "image": "swiggy-data/images/mutton-do-pyaza-combo.jpg"
+                    "image": "food-images/mutton-do-pyaza-combo.jpg"
                 },
                 {
                     "name": "Crispy Burger Combo",
@@ -1276,7 +1276,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Crispy Chicken Burger [2 Pieces]+Crispy Chicken Lollipop [4 Pieces]+Fries [Half]",
                     "tag": "",
-                    "image": "swiggy-data/images/crispy-burger-combo.jpg"
+                    "image": "food-images/crispy-burger-combo.jpg"
                 },
                 {
                     "name": "Chicken Dum Biryani [Half]",
@@ -1288,7 +1288,7 @@ const MENU_DATA = {
                     ],
                     "desc": "",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-dum-biryani-half.jpg"
+                    "image": "food-images/chicken-dum-biryani-half.jpg"
                 },
                 {
                     "name": "Chicken Masala With 3 Rumali Roti",
@@ -1300,7 +1300,7 @@ const MENU_DATA = {
                     ],
                     "desc": "",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-masala-with-3-rumali-roti.jpg"
+                    "image": "food-images/chicken-masala-with-3-rumali-roti.jpg"
                 }
             ]
         },
@@ -1317,7 +1317,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Basmati rice layered with tender chicken, slow cooked in Hyderabadi spices.",
                     "tag": "",
-                    "image": "swiggy-data/images/chicken-biryani-quarter-1-piece.jpg"
+                    "image": "food-images/chicken-biryani-quarter-1-piece.jpg"
                 }
             ]
         },
@@ -1334,7 +1334,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Chicken Biryani+Chicken Wing [1 Pieces]",
                     "tag": "",
-                    "image": "swiggy-data/images/biryani-value-meal.jpg"
+                    "image": "food-images/biryani-value-meal.jpg"
                 },
                 {
                     "name": "1 Burger With Lollipop [2 Pieces] Value Meal",
@@ -1358,7 +1358,7 @@ const MENU_DATA = {
                     ],
                     "desc": "",
                     "tag": "",
-                    "image": "swiggy-data/images/1-burger-with-fries-combo.jpg"
+                    "image": "food-images/1-burger-with-fries-combo.jpg"
                 },
                 {
                     "name": "Roast Rice",
@@ -1370,7 +1370,7 @@ const MENU_DATA = {
                     ],
                     "desc": "Spicy roast rice along with roasted chicken [1 piece].",
                     "tag": "",
-                    "image": "swiggy-data/images/roast-rice.jpg"
+                    "image": "food-images/roast-rice.jpg"
                 }
             ]
         },
